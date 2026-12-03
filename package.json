@@ -4,7 +4,7 @@
   "private": true,
   "description": "TrafficWatch trusted admin API for report moderation and member restrictions",
   "main": "index.js",
-  "engines": { "node": "20.20.2" },
+  "engines": { "node": "24.12.0" },
   "scripts": { "start": "node index.js" },
   "dependencies": {
     "cors": "^2.8.5",
